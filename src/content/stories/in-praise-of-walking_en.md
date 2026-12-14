@@ -1,8 +1,8 @@
 ---
 title: In Praise of Walking
 slug: in-praise-of-walking
-date: 2026-12-25
-draft: true
+date: 2026-12-14
+draft: false
 lang: en
 topics:
   - mental health

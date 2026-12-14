@@ -1,8 +1,8 @@
 ---
 title: 걷기 예찬
 slug: in-praise-of-walking
-date: 2026-12-25
-draft: true
+date: 2026-12-14
+draft: false
 lang: ko
 topics:
   - mental health
