@@ -8,6 +8,9 @@ topics:
   - mental health
 featured: false
 ---
+
+[▶ 유튜브에서 낭독 영상 보기](https://www.youtube.com/shorts/d7ptrAKzQQQ)
+
 63세인 그에게 목숨과 바꾸어도 아깝지 않은 아들 하나 있다.
 26세인 그의 아들은 남들과 달랐다. 하루가 다르게 자라나는 몸에 비해
 정신은 2.3세에서 멈춰버렸다. 치매에 걸린 어머니까지 혼자 간병을 하고
